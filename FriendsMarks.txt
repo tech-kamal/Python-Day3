@@ -1,0 +1,9 @@
+,Names,Subject,Marks,Class
+0,Rohan,Maths,13,5
+1,Sohan,Hindi,45,8
+2,Amit,English,57,3
+3,Pankaj,Tech,78,6
+4,Suresh,Maths,78,8
+5,Pinku,Hindi,98,5
+6,Rinku,English,67,6
+7,Dharmedra,Tech,80,5
